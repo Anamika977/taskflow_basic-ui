@@ -49,14 +49,6 @@ taskflow-ui/
 
 ---
 
-## How to Run
-
-1. Unzip the folder
-2. Open `index.html` in Chrome / Firefox / Edge
-3. That’s it — no npm, no server needed
-
----
-
 ## How to Explain This in an Interview
 
 ### 1. Problem Statement
