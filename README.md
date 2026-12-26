@@ -7,7 +7,7 @@ Perfect for showcasing UI/UX skills, responsive design, state management, and mo
 
 ## Live Demo
 
-Just open `index.html` in any modern browser. No build step required.
+Just open `index.html` in any modern browser.
 
 ---
 
